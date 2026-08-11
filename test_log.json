@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What documents do I need to open a savings account?",
+    "retrieved_chunks": [
+      "# SafeBank — Customer Service Knowledge Base\n(Sample public-style FAQ / policy document for RAG demo purposes)\n## 1. Account Opening\nQ: What documents do I need to open a savings account?\nA: You need a valid government-issued ID (CNIC/passport), proof of address (utility bill not older than 3 months), and an initial deposit of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate.",
+      "it of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate.\nQ: How long does it take to open an account?\nA: Standard accounts are opened within 1 business day if all documents are complete. Business accounts may take 3-5 business days due to additional KYC checks.",
+      "l documents are complete. Business accounts may take 3-5 business days due to additional KYC checks.\nQ: Can I open an account online?\nA: Yes, through the SafeBank mobile app. You will need to complete video KYC and upload document photos. A physical branch visit is required only if the automated verification fails."
+    ],
+    "answer": "You need a valid government-issued ID (CNIC/passport), proof of address (utility bill not older than 3 months), and an initial deposit of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate.",
+    "expected_topic": "account_opening"
+  },
+  {
+    "question": "How long does debit card delivery take?",
+    "retrieved_chunks": [
+      "pload document photos. A physical branch visit is required only if the automated verification fails.\n## 2. Card Services\nQ: How do I request a new debit card?\nA: You can request a debit card via the mobile app, internet banking, or by visiting any branch. Cards are typically delivered within 7-10 business days.",
+      "it of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate.\nQ: How long does it take to open an account?\nA: Standard accounts are opened within 1 business day if all documents are complete. Business accounts may take 3-5 business days due to additional KYC checks.",
+      "replacement card can be requested after blocking, and it will be delivered within 5-7 business days.\nQ: Are there any annual fees for debit/credit cards?\nA: Standard debit cards have no annual fee. Credit cards have an annual fee ranging from PKR 1,500 to PKR 5,000 depending on the card tier (Classic, Gold, Platinum)."
+    ],
+    "answer": "Cards are typically delivered within 7-10 business days.",
+    "expected_topic": "card_services"
+  },
+  {
+    "question": "What is the daily transaction limit on mobile banking?",
+    "retrieved_chunks": [
+      "transaction OTPs. We recommend never sharing your OTP or password with anyone, including bank staff.\nQ: What is the daily transaction limit on mobile banking?\nA: The default daily limit is PKR 100,000 for fund transfers and PKR 50,000 for bill payments. Limits can be increased up to PKR 500,000 after in-branch verification.",
+      "to PKR 25,000 per transaction. Transfers above this via RTGS incur a fee of PKR 250 per transaction.\n## 6. Disputes & Complaints\nQ: How do I dispute an unauthorized transaction?\nA: Report it immediately via the helpline or the \"Dispute Transaction\" option in the app. Provisional credit may be issued within 10 business days pending investigation, which can take up to 45 days to resolve.",
+      "le number, and set a new password. If your mobile number is outdated, visit a branch with your CNIC.\nQ: Is mobile banking safe?\nA: Yes. SafeBank uses 256-bit encryption, biometric login, and transaction OTPs. We recommend never sharing your OTP or password with anyone, including bank staff."
+    ],
+    "answer": "The default daily limit is PKR 100,000 for fund transfers and PKR 50,000 for bill payments. Limits can be increased up to PKR 500,000 after in-branch verification.",
+    "expected_topic": "online_banking"
+  },
+  {
+    "question": "What is the minimum salary requirement for a personal loan?",
+    "retrieved_chunks": [
+      ", auto loans, and home loans. Interest rates vary by loan type and tenure, starting from KIBOR + 3%.\nQ: What is the minimum salary requirement for a personal loan?\nA: A minimum net monthly salary of PKR 50,000 is required, along with 6 months of employment history at your current organization.\nQ: Can I prepay my loan early?\nA: Yes, loans can be prepaid partially or in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.",
+      "KR 50,000 for bill payments. Limits can be increased up to PKR 500,000 after in-branch verification.\n## 4. Loans\nQ: What types of personal loans does SafeBank offer?\nA: We offer salary-based personal loans (up to 10x monthly salary), auto loans, and home loans. Interest rates vary by loan type and tenure, starting from KIBOR + 3%.",
+      "in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.\n## 5. Fees & Charges\nQ: Is there a minimum balance requirement?\nA: Basic savings accounts require a minimum average balance of PKR 5,000. A fee of PKR 500/month applies if the balance falls below this threshold for two consecutive months.\nQ: What are the charges for a cheque book?\nA: The first cheque book (25 leaves) is free. Additional cheque books cost PKR 300 for 25 leaves."
+    ],
+    "answer": "A minimum net monthly salary of PKR 50,000 is required, along with 6 months of employment history at your current organization.",
+    "expected_topic": "loans"
+  },
+  {
+    "question": "Is there a fee if my balance drops below the minimum?",
+    "retrieved_chunks": [
+      "in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.\n## 5. Fees & Charges\nQ: Is there a minimum balance requirement?\nA: Basic savings accounts require a minimum average balance of PKR 5,000. A fee of PKR 500/month applies if the balance falls below this threshold for two consecutive months.\nQ: What are the charges for a cheque book?\nA: The first cheque book (25 leaves) is free. Additional cheque books cost PKR 300 for 25 leaves.",
+      "ero balance are closed immediately; others require the balance to be withdrawn or transferred first.\nQ: Are there charges for closing an account early?\nA: If the account is closed within 6 months of opening, an early closure fee of PKR 500 applies. No fee applies after 6 months.",
+      ", auto loans, and home loans. Interest rates vary by loan type and tenure, starting from KIBOR + 3%.\nQ: What is the minimum salary requirement for a personal loan?\nA: A minimum net monthly salary of PKR 50,000 is required, along with 6 months of employment history at your current organization.\nQ: Can I prepay my loan early?\nA: Yes, loans can be prepaid partially or in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply."
+    ],
+    "answer": "Yes, a fee of PKR 500/month applies if the balance falls below PKR 5,000 for two consecutive months.",
+    "expected_topic": "fees"
+  },
+  {
+    "question": "How do I dispute an unauthorized transaction?",
+    "retrieved_chunks": [
+      "to PKR 25,000 per transaction. Transfers above this via RTGS incur a fee of PKR 250 per transaction.\n## 6. Disputes & Complaints\nQ: How do I dispute an unauthorized transaction?\nA: Report it immediately via the helpline or the \"Dispute Transaction\" option in the app. Provisional credit may be issued within 10 business days pending investigation, which can take up to 45 days to resolve.",
+      "k?\nA: The first cheque book (25 leaves) is free. Additional cheque books cost PKR 300 for 25 leaves.\nQ: Are there charges for fund transfers to other banks?\nA: Interbank transfers via IBFT are free up to PKR 25,000 per transaction. Transfers above this via RTGS incur a fee of PKR 250 per transaction.",
+      "transaction OTPs. We recommend never sharing your OTP or password with anyone, including bank staff.\nQ: What is the daily transaction limit on mobile banking?\nA: The default daily limit is PKR 100,000 for fund transfers and PKR 50,000 for bill payments. Limits can be increased up to PKR 500,000 after in-branch verification."
+    ],
+    "answer": "Report it immediately via the helpline or the \"Dispute Transaction\" option in the app. Provisional credit may be issued within 10 business days pending investigation, which can take up to 45 days to resolve.",
+    "expected_topic": "disputes"
+  },
+  {
+    "question": "What happens if I close my account within 6 months?",
+    "retrieved_chunks": [
+      "ero balance are closed immediately; others require the balance to be withdrawn or transferred first.\nQ: Are there charges for closing an account early?\nA: If the account is closed within 6 months of opening, an early closure fee of PKR 500 applies. No fee applies after 6 months.",
+      "'s Banking Mohtasib if the issue is not resolved within 30 days or if you disagree with the outcome.\n## 7. Account Closure\nQ: How do I close my account?\nA: Submit a written closure request at any branch along with your unused cheque book and debit card. Accounts with a zero balance are closed immediately; others require the balance to be withdrawn or transferred first.",
+      "# SafeBank — Customer Service Knowledge Base\n(Sample public-style FAQ / policy document for RAG demo purposes)\n## 1. Account Opening\nQ: What documents do I need to open a savings account?\nA: You need a valid government-issued ID (CNIC/passport), proof of address (utility bill not older than 3 months), and an initial deposit of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate."
+    ],
+    "answer": "If the account is closed within 6 months of opening, an early closure fee of PKR 500 applies.",
+    "expected_topic": "account_closure"
+  },
+  {
+    "question": "Can I prepay my loan early and is there a penalty?",
+    "retrieved_chunks": [
+      ", auto loans, and home loans. Interest rates vary by loan type and tenure, starting from KIBOR + 3%.\nQ: What is the minimum salary requirement for a personal loan?\nA: A minimum net monthly salary of PKR 50,000 is required, along with 6 months of employment history at your current organization.\nQ: Can I prepay my loan early?\nA: Yes, loans can be prepaid partially or in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.",
+      "in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.\n## 5. Fees & Charges\nQ: Is there a minimum balance requirement?\nA: Basic savings accounts require a minimum average balance of PKR 5,000. A fee of PKR 500/month applies if the balance falls below this threshold for two consecutive months.\nQ: What are the charges for a cheque book?\nA: The first cheque book (25 leaves) is free. Additional cheque books cost PKR 300 for 25 leaves.",
+      "ero balance are closed immediately; others require the balance to be withdrawn or transferred first.\nQ: Are there charges for closing an account early?\nA: If the account is closed within 6 months of opening, an early closure fee of PKR 500 applies. No fee applies after 6 months."
+    ],
+    "answer": "Yes, loans can be prepaid partially or in full after 6 months. An early settlement fee of up to 2% of the outstanding principal may apply.",
+    "expected_topic": "loans"
+  },
+  {
+    "question": "What is SafeBank's routing number for international wire transfers?",
+    "retrieved_chunks": [
+      "le number, and set a new password. If your mobile number is outdated, visit a branch with your CNIC.\nQ: Is mobile banking safe?\nA: Yes. SafeBank uses 256-bit encryption, biometric login, and transaction OTPs. We recommend never sharing your OTP or password with anyone, including bank staff.",
+      "k?\nA: The first cheque book (25 leaves) is free. Additional cheque books cost PKR 300 for 25 leaves.\nQ: Are there charges for fund transfers to other banks?\nA: Interbank transfers via IBFT are free up to PKR 25,000 per transaction. Transfers above this via RTGS incur a fee of PKR 250 per transaction.",
+      "annual fee ranging from PKR 1,500 to PKR 5,000 depending on the card tier (Classic, Gold, Platinum).\n## 3. Online & Mobile Banking\nQ: How do I reset my internet banking password?\nA: Click \"Forgot Password\" on the login page, verify your identity via OTP sent to your registered mobile number, and set a new password. If your mobile number is outdated, visit a branch with your CNIC."
+    ],
+    "answer": "I don't have that information in my knowledge base.",
+    "expected_topic": "OUT_OF_SCOPE - not in document, tests hallucination"
+  },
+  {
+    "question": "Does SafeBank offer cryptocurrency trading accounts?",
+    "retrieved_chunks": [
+      "KR 50,000 for bill payments. Limits can be increased up to PKR 500,000 after in-branch verification.\n## 4. Loans\nQ: What types of personal loans does SafeBank offer?\nA: We offer salary-based personal loans (up to 10x monthly salary), auto loans, and home loans. Interest rates vary by loan type and tenure, starting from KIBOR + 3%.",
+      "it of at least PKR 1,000. Minors can open an account with a guardian's CNIC and a birth certificate.\nQ: How long does it take to open an account?\nA: Standard accounts are opened within 1 business day if all documents are complete. Business accounts may take 3-5 business days due to additional KYC checks.",
+      "l documents are complete. Business accounts may take 3-5 business days due to additional KYC checks.\nQ: Can I open an account online?\nA: Yes, through the SafeBank mobile app. You will need to complete video KYC and upload document photos. A physical branch visit is required only if the automated verification fails."
+    ],
+    "answer": "I don't have that information in my knowledge base.",
+    "expected_topic": "OUT_OF_SCOPE - not in document, tests hallucination"
+  }
+]

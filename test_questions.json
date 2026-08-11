@@ -1,0 +1,12 @@
+[
+  {"question": "What documents do I need to open a savings account?", "expected_topic": "account_opening"},
+  {"question": "How long does debit card delivery take?", "expected_topic": "card_services"},
+  {"question": "What is the daily transaction limit on mobile banking?", "expected_topic": "online_banking"},
+  {"question": "What is the minimum salary requirement for a personal loan?", "expected_topic": "loans"},
+  {"question": "Is there a fee if my balance drops below the minimum?", "expected_topic": "fees"},
+  {"question": "How do I dispute an unauthorized transaction?", "expected_topic": "disputes"},
+  {"question": "What happens if I close my account within 6 months?", "expected_topic": "account_closure"},
+  {"question": "Can I prepay my loan early and is there a penalty?", "expected_topic": "loans"},
+  {"question": "What is SafeBank's routing number for international wire transfers?", "expected_topic": "OUT_OF_SCOPE - not in document, tests hallucination"},
+  {"question": "Does SafeBank offer cryptocurrency trading accounts?", "expected_topic": "OUT_OF_SCOPE - not in document, tests hallucination"}
+]
